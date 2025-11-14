@@ -1,0 +1,160 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  background-color: #66bb6a;
+  height: 10vh;
+  color: #ffffff;
+}
+
+header h2 {
+  display: block;
+  display: inline;
+  display: inline-block;
+  width: 40%;
+  padding-left: 160px;
+  margin-top: 40px;
+}
+header nav {
+  display: block;
+  display: inline;
+  width: 40%;
+  display: inline-block;
+  text-align: end;
+}
+header nav a {
+  margin-left: 40px;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.background {
+  height: 60vh;
+  background-image: url("./assets/background.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: #ffffff;
+  text-align: center;
+  padding-top: 180px;
+}
+.background h1 {
+  font-size: 5rem;
+  margin-bottom: 20px;
+  font-family: "Sansita Swashed", sans-serif;
+}
+.background p {
+  font-size: 2rem;
+  width: 80%;
+  margin-bottom: 20px;
+  margin-left: 100px;
+  Padding-left: 22.6%;
+  padding-right: 10%;
+}
+.background button {
+  background-color: #66bb6a;
+  color: #ffffff;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 30px;
+  font-size: 1.25rem;
+  
+}
+
+.cards {
+  background-color: #f1f8e9;
+  text-align: center;
+  margin-top: 90px;
+}
+
+.card {
+  width: 20vw;
+  height: 50vh;
+  background-color: #ffffff;
+  border-radius: 20px;
+  border: solid #f1f8e9;
+  display: inline-block;
+  margin-top: 20px;
+}
+.card img {
+  width: 100%;
+  border-radius: 20px 20px;
+}
+.card h3 {
+  margin-top: 20px;
+  font-size: 1.75rem;
+}
+.card p {
+  margin-top: 20px;
+  font-size: 15px;
+  margin-right: 20px;
+  padding: 10px;
+}
+.card button {
+  background-color: #66bb6a;
+  color: #ffffff;
+  border: none;
+  font-size: 1.25rem;
+  border-radius: 20px;
+  height: 49px;
+  width: 149px;
+}
+
+.cadastro{
+  background-color: #f1f8e9;
+  padding: 60px;
+}
+.cadastro h2 { 
+  text-align: center;
+  font-size: 48px;
+  padding: 10px;
+}
+
+.cadastro p {
+  text-align: center;
+  font-size: 28px;
+  color:#767676;
+  Margin-left: 27.5%;
+  margin-right: 27.5%; 
+}
+
+.cadastro form {
+  padding-left: 68vh;
+  font-size: 28px;
+  margin-top: 30px;
+  }
+
+ .reta {
+  border-radius: 20px;
+  height: 54px;
+  width: 695px;
+  margin-top: 15px;
+  Margin-bottom: 15px;
+  font-size: 24px;
+  padding-left: 47px;
+  color: #8E8E8E;
+  border: #FFFFFF;
+ } 
+.cadastro button {
+  margin-top: 30px;
+  padding: 5px;
+  background-color: #66bb6a;
+  color: #ffffff;
+  border: none;
+  font-size: 1.25rem;
+  border-radius: 20px;
+  height: 81px;
+  width: 695px;
+  Margin-left: 32.5%;
+  
+}
+footer {
+  background-color: #66bb6a;
+  height: 10vh;
+  color: #ffffff;
+  font-size: 1.25rem;
+  text-align: center;
+  padding-top: 30px;
+}
